@@ -1,0 +1,19 @@
+.title {
+  color: blue;
+  font-size: 24px;
+}
+
+.welcome {
+  color: green;
+  font-size: 18px;
+}
+
+.content {
+  color: black;
+  font-size: 16px;
+}
+
+header {
+  background-color: lightgray;
+  padding: 10px;
+}
